@@ -222,4 +222,10 @@ For press and partnership questions, use the [contact form](https://osaidefense.
 
 ## Open decisions
 
-Clear space, minimum size, print colours, the canonical mark and usage terms are not set yet. [TODO.md](TODO.md) lists them with the fixes still due on the website.
+The guides this one is modelled on also set the items below. The site does not state them, so this guide does not either. An OSAI Defense owner needs to decide:
+
+- **Clear space and minimum size** for the logo and the mark.
+- **Print colours:** CMYK and Pantone matches for the core colours. Machine conversions from RGB shift too much to publish without a proof.
+- **Which mark is canonical:** the header mark, the app icon or the share-card version. The press kit's "Download mark (SVG)" link serves the app icon.
+- **Usage terms:** who may use the logo, what needs written permission, and the licence for this repository. The website code is under the BSD 2-Clause licence; the logo and name are not covered by a stated licence or trademark notice.
+- **Owner and review cycle** for this guide.
