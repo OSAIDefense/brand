@@ -1,0 +1,50 @@
+/* Copied from src/styles/global.css in OSAIDefense/www (commit bb84c01). Keep in sync with the site. */
+:root {
+  /* Palette */
+  --navy-950: #050d1c;
+  --navy-900: #0a1730;
+  --navy-800: #11223f;
+  --navy-700: #1b3157;
+  --navy-600: #2a4470;
+  --ivory: #fbf8f1;
+  --ivory-2: #f4efe3;
+  --paper: #ffffff;
+  --rule: #e3dccb;
+  --rule-strong: #cfc6b1;
+  --ink: #1c1f24;
+  --ink-2: #3c4048;
+  --ink-3: #636874;
+  --blue: #1f5fff;
+  --blue-600: #1749cc;
+  --blue-300: #8fb0ff;
+  --blue-100: #e6edff;
+  --red: #c4362b;
+  --red-100: #fbe9e6;
+  --amber: #8a5600;
+  --amber-100: #fbf0d9;
+  --green: #1d7a4e;
+  --green-100: #e2f3ea;
+
+  /* Type */
+  --font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Public Sans Variable', 'Public Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --step--1: clamp(0.84rem, 0.82rem + 0.1vw, 0.9rem);
+  --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.09rem);
+  --step-1: clamp(1.2rem, 1.13rem + 0.35vw, 1.4rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.7vw, 1.85rem);
+  --step-3: clamp(1.8rem, 1.5rem + 1.4vw, 2.6rem);
+  --step-4: clamp(2.2rem, 1.7rem + 2.5vw, 3.6rem);
+  --step-5: clamp(2.7rem, 1.8rem + 4.4vw, 5.4rem);
+
+  /* Space and shape */
+  --gutter: clamp(1.1rem, 0.6rem + 2.4vw, 2.5rem);
+  --section: clamp(4rem, 2.8rem + 6vw, 8rem);
+  --max: 1240px;
+  --max-text: 42rem;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgb(10 23 48 / 0.06), 0 8px 24px -12px rgb(10 23 48 / 0.18);
+  --shadow-lg: 0 2px 4px rgb(10 23 48 / 0.06), 0 24px 48px -20px rgb(10 23 48 / 0.32);
+  --focus: 0 0 0 3px var(--paper), 0 0 0 6px var(--blue);
+}
